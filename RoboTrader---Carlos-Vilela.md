@@ -1,0 +1,2 @@
+O Proteto RoboTrader é um sistema para automatizar operações em Bolsa de Valores e Mercadorias e Futuros para a Plataforma MetaTrader, desenvolvido inicialmente como um Projeto de Conclusão de Curso em Engenharia de Computação do Aluno Carlos Bezerra Vilela no Centro Universitário UniCarioca na Unidade de Rio Comprido.
+Houveram exaustivas pesquisas e simulações, sejam Scaper, DayTrader, SwingTrader, com finalidade de compreender a dinâmica do mercado e a formação de preços, mais ainda métodos e estratégias operacionais. 
