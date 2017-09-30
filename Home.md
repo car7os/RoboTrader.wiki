@@ -32,6 +32,7 @@
 <li>Estruturas básicas do Robô para o Mercado Financeiro</li>
 <li>Estratégias básicas para o Robô do Mercado Financeiro</li>
 <li>Desempenho do Robô em conta de Demonstração</li>
+<li>Como Declarar o Imposto de Renda Pessoa Física</li>
 <li>Conclusões</li>
 </lu>
 </p>
