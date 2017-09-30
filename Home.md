@@ -26,6 +26,9 @@
 <li>Diferenças entre Mercado Primário e Mercado Secundário</li>
 <li>Definição de Hedge</li>
 <li>Definição de Especulação</li>
+<li>crescente numero de Robôs do Mercado Financeiro</li>
+<li>Estruturas básicas do Robô para o Mercado Financeiro</li>
+<li>Estratégias básicas para o Robô do Mercado Financeiro</li>
 <li></li>
 
 </lu>
